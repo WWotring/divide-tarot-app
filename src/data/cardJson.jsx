@@ -1,6 +1,3 @@
-//import { Children } from "react/cjs/react.production.min";
-
-// add id field?
 export const tarotCardJson = [
    {
        "dateCompleted": "2023-07-16",
@@ -16,7 +13,7 @@ export const tarotCardJson = [
         "size": "22x28",
         "tag": "major",
         "tarot-number": "01",
-        "text": "The Will depicts the Magician in traditional tarot. Charismatic trickster, huckster, illusionist, with all the tools of the arcana at hand.  The Will asks you to be aware of potential manipulators. Question simple answers, claims with little evidence, and your own desire for something to be true. Be aware of your own ability to manipulate others and yourself. Consider another path before you erode trust and damage relationships. Question what the magician shows you, even when you are the magician.",
+        "text": "The Will depicts the Magician in traditional tarot. Charismatic trickster, huckster, illusionist, with all the tools of the arcana at hand.  The Will asks you to be aware of potential manipulators. Question simple answers, claims with little evidence, and your own desire for something to be true. Be aware of your own ability to manipulate others and yourself. Consider another path before you erode trust and damage relationships. Question what the magician shows you, even when you are the magician. Alternatively, the Will may call for you to take stock of your resources, your skills, your desires and needs and set your direction accordingly.",
         "uri": "magus_sm.jpeg",
      },{
         "dateCompleted": "2020-12-26",
@@ -24,7 +21,7 @@ export const tarotCardJson = [
         "size": "22x28",
         "tag": "major",
         "tarot-number": "02",
-        "text": "The Priestess in a traditional deck. She bears arcane knowledge and keeps herself separate from the world. Don't let your fears keep you away from the joys of existence. There is value in retreat, in study, in deepening your understanding of how you want to walk the earth. But don't lose sight of living and breathing, stretching and becoming and connecting. You don't need to wait for anyone else to save you, not god, alien, nor apocalypse. Everything is already out there waiting for you. This card recognizes you may need stillness now but warns against stasis.",
+        "text": "The Priestess in a traditional deck. She bears arcane knowledge and separates herself from the world. Don't let your fears keep you away from the joys of existence. There is value in retreat, in study, in deepening your understanding of how you want to walk the earth. But don't lose sight of living and breathing, stretching and becoming and connecting. You don't need to wait for anyone else to save you, not gods, aliens, apocalypses or AI. Everything is already out there waiting for you. This card recognizes you may need stillness now but warns against stasis, inflexibility or getting too lost in what you know and believing yourself to be the keeper of Truth.",
         "uri": "priestess_sm.jpeg",
      },{
         "dateCompleted": "2022-06-24",
@@ -32,7 +29,7 @@ export const tarotCardJson = [
         "size": "22x28",
         "tag": "major",
         "tarot-number": "03",
-        "text": "The Empress in traditional tarot decks. Her focus is often on reproductive activities and a healthy bounteous abundance. This card's focus is reproduction, the role of those who can be pregnant, the risks and fears, desires and dreams. You may be undergoing a reproductive struggle or wrestling with traditional feminine roles within society or your relationship with femininity. Remember that your body is your own. You have every right to enjoy its bounty, feed it, touch it, modify it, challenge it, and claim it.",
+        "text": "The Empress in traditional tarot decks. Her focus is often on reproductive activities and a healthy bounteous abundance. This card's focus is reproduction, especially the physicality of it, the role of those who can be pregnant, the risks and fears, desires and dreams. You may be undergoing a reproductive struggle or wrestling with traditional feminine roles within society or your relationship with femininity. Remember that your body is your own. You have every right to enjoy its bounty, feed it, touch it, modify it, challenge it, and claim it.",
         "uri": "multiplier_sm.jpeg",
      },{
         "dateCompleted": "2021-01-17",
@@ -40,7 +37,7 @@ export const tarotCardJson = [
         "size": "22x28",
         "tag": "major",
         "tarot-number": "04",
-        "text": "The Emperor in traditional tarot. He is the patriarch. He is order. This painting reflects the God of my childhood: judgmental, ever-watching and demanding love as obedience and an abdication of the giver's self. Masculinity and leadership should not be anything like this horror. It should be gentleness - love that does not demand, but serves and returns respect for respect, joy for joy. The card indicates the influence of an authority in your life, good or bad. It may indicate better leadership is needed or push for you to fill that role. It may bring your attention to the structure and rules in your life. External hierarchies may be of importance.",
+        "text": "The Emperor in traditional tarot. He is the patriarch. He is order. Judgmental, ever-watching and demanding love as obedience and an abdication of the giver's self. The card indicates the influence of an authority in your life, good or bad. It may indicate better leadership is needed or push for you to fill that role, providing support, stability and guidance. It may bring your attention to the hierarchies, structure and rules in your life. You may need to provide them for yourself if you lack stability.",
         "uri": "emperor_sm.jpeg",
      },{
         "dateCompleted": "2021-05-13",
@@ -56,7 +53,7 @@ export const tarotCardJson = [
         "size": "22x28",
         "tag": "major",
         "tarot-number": "06",
-        "text": "The Lover is about relationships. It highlights the roles we play, the societal expectations that influence us and the ways that we navigate them. When painting this, I was thinking about Adam and Eve and the way their story imposes a framework for gender relations that is still in place today. I was thinking about Lilith and her successful rejection of those roles. The Tree of Good and Evil and its forbidden knowledge, there to tempt but also to grant full humanity. This is a moment to examine your place in the world and in your relationships. Do the roles you play and the path you walk serve you? Is it time to do something new, to become someone new? Or do you have knowledge to share with someone who has a decision to make? You can always choose to take wing and reject the predetermined course. Make your own mythos, see the world through your own lens. ",
+        "text": "The Lover is about relationships. It highlights the roles we play, the societal expectations that influence us and the ways that we navigate them. When painting this, I was thinking about Adam and Eve and the way their story imposes a framework for gender relations that is still in place today. I was thinking about Lilith and her successful rejection of those roles. The Tree of Good and Evil and its forbidden knowledge, there to tempt but also to grant full humanity. This is a moment to examine your place in the world and in your relationships. Do the roles you play and the path you walk serve you? Is it time to do something new, to become someone new? Or do you have knowledge to share with someone who has a decision to make? You can always choose to take wing and reject the predetermined course. Make your own mythos, see the world through your own lens.  Make your own relationship rules, collaboratively if possible.",
         "uri": "lover_sm.jpeg",
      },{
         "dateCompleted": "2021-03-12",
@@ -72,7 +69,7 @@ export const tarotCardJson = [
         "size": "22x28",
         "tag": "major",
         "tarot-number": "08",
-        "text": "The Law is traditionally Justice. This card reflects on the state as maker and breaker of the rules and wielder of the sword of sanctioned violence. This card asks us what imbalances are at play in our lives. Where are we accepting what we could change? How are we using our power to benefit our communities? This card may indicate other entanglements with government such as a visit to the DMV, a community meeting to attend, or taxes or stickers to attend to.",
+        "text": "The Law is traditionally Justice. This card reflects on the state as maker and breaker of the rules and wielder of the sword of sanctioned violence. It separates the idea of Law from that of Morality. This card asks us what power imbalances are at play in our lives. Where are we accepting what we could change? Are we holding the powerful to account? How are we using our power to benefit our communities? This card may indicate other entanglements with government such as a visit to the DMV, jury duty, a community meeting to attend, or taxes or stickers to attend to.",
         "uri": "law_sm.jpeg",
      },{
         "dateCompleted": "2021-04-18",
@@ -88,7 +85,7 @@ export const tarotCardJson = [
         "size": "22x28",
         "tag": "major",
         "tarot-number": "10",
-        "text": "The Wheel is a card of change. Some view it as seasonal changes or changes brought about by the hand of Fate. I painted this while thinking about the seemingly unending struggle between the forces of repression and freedom. Our society cycles through periods of authoritarian repression, usually taking rights away from minorities and women while empowering cruelty. Eventually the People seize the wheel and regain what is rightfully ours. The Wheel calls attention to our history and our future and how they are connected. The Wheel knows that nothing is forever and change is inevitable. Pulling the Wheel may mean you are experiencing the impacts of this change. It may be a reminder to grab the rope and pull, whether that is calling your senator, making a sign to carry, or supporting a friend who has been impacted. Every hand helps turn the wheel; we make our own luck. Drawing the wheel indicates that change is on the horizon.",
+        "text": "The Wheel is a card of change. Some view it as seasonal changes or changes brought about by the hand of Fate. The Wheel reflects the seemingly unending struggle between the forces of repression and freedom. It knows that nothing is forever and change is inevitable; that our history is connected to our future. Pulling the Wheel may mean you are experiencing the impacts of change. It may be a reminder to grab the rope and pull, taking advantage of an opportunity arising now and gone soon. Every hand helps turn the wheel; we make our own luck.",
         "uri": "wheel_sm.jpeg",
      },{
         "dateCompleted": "2021-01-28",
@@ -136,7 +133,7 @@ export const tarotCardJson = [
         "size": "22x28",
         "tag": "major",
         "tarot-number": "16",
-        "text": "The Realization is traditionally the Tower. While it can mean catastrophic change outside your control, it also points to a shattering of old understandings of the world, giving way and allowing fresh growth and new understanding. An unexpected realization changes everything.  Don't be afraid; though leaving old systems of belief can be hard to do, it will free you to grow and learn and see more clearly than before. A protective tower can be a prison. It is time to move beyond it, accepting a new information or perspective.",
+        "text": "The Realization is traditionally the Tower. While it can mean catastrophic change outside your control, it also points to a shattering of old understandings of the world, giving way and allowing fresh growth and new understanding. An unexpected realization changes everything.  Don't be afraid; though leaving old systems of belief can be hard to do, it will free you to grow and learn and see more clearly than before. A protective tower can be a prison. It is time to move beyond it, accepting new information or perspective.",
         "uri": "tower_sm.jpeg",
      },{
         "dateCompleted": "2020-09-19",
@@ -144,7 +141,7 @@ export const tarotCardJson = [
         "size": "16x20",
         "tag": "major",
         "tarot-number": "17",
-        "text": "The guidance of the star is faith, but do not trust middle men or intercessors. Access your moral center, your strength, and do not be willfully blind as you seek.",
+        "text": "The Star lights the way in the darkness. It embodies our hope in the face of frightening and unknown things. Sometimes you will find yourself cast as 'the thing that goes bump in the night'. If you've been given the role, why not stretch your wings and navigate by the Star? What is there to fear when you are one of the horrors? You're well on your way. You might as well get comfortable and makes some friends along the way. Discover what dreams you can realize with faith and hope to inspire them.",
         "uri": "star_sm.jpeg",
      },{
         "dateCompleted": "2021-11-21",
@@ -152,7 +149,7 @@ export const tarotCardJson = [
         "size": "22x28",
         "tag": "major",
         "tarot-number": "18",
-        "text": "The moon lights paths into our unconscious depths as well as our fears. Be brave, know yourself, accept yourself, and harness your creative self.",
+        "text": "The moon lights paths into our unconscious depths and illuminates our fears. Half seen things are not what they first appear to be. Take courage and be sure to respond rather than react. The moon also represents natural ebb and flow. This may be a moment of movement into out or out of creativity, sexuality, or just energy for living in general. Take a moment to connect to your intuition and listen to yourself.",
         "uri": "moon_sm.jpeg",
      },{
         "dateCompleted": "2021-04-24",
@@ -160,7 +157,7 @@ export const tarotCardJson = [
         "size": "22x28",
         "tag": "major",
         "tarot-number": "19",
-        "text": "Joyful and connected, the sun is Life unbounded and shared.",
+        "text": "The Sun embraces the joy of existing. Consciousness experiencing itself on a little speck of a planet in an infinite ocean of time and space; learning that existing can be bliss. The darkness still exists but it is time to embrace the warmth and camaraderie to be found on a summer day at the beach.",
         "uri": "sun_sm.jpeg",
      },{
         "dateCompleted": "2021-06-15",
@@ -168,7 +165,7 @@ export const tarotCardJson = [
         "size": "22x28",
         "tag": "major",
         "tarot-number": "20",
-        "text": "The old self is shed. The New emerges, ready to complete the cycle of growth.",
+        "text": "The Rebirth is classically Judgement. It is a moment away from starting again. Launching yourself back into the cycle of growth as a new being born of experience and realization, of deliberate change and opportunity taken. This is self creation and it is transformative. We will walk the spiral many times if we are lucky, each time completing a cycle of growth bringing us closer to our authentic and not static selves. It is time to let the old conceptions of self drop away. The old coping mechanisms, the old sins and embarrassments. The armor. The next arcana is the unity of the Whole.",
         "uri": "judgement_sm.jpeg",
      },{
         "dateCompleted": "2022-11-27",
@@ -176,7 +173,7 @@ export const tarotCardJson = [
         "size": "22x28",
         "tag": "major",
         "tarot-number": "21",
-        "text": "The Earth is the whole of our universe. Our interconnections are infinite and precious. Those who block efforts to stop warming while they talk about saving the human race by moving to Mars with their friends are not our allies. They do not care about individual lives. They do not empathize.",
+        "text": "The Earth is the whole of our universe. Our interconnections are infinite and precious. The Whole is Unity. Though fleeting, it is the culmination of a cycle of growth. It is the moment of connection and oneness. Of celebratory Being. It is a recognition of joyful selfhood only possible when we know we are not alone and that we matter and belong.",
         "uri": "universe_sm.jpeg",
      },{
         "dateCompleted": "2020-11-17",
